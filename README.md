@@ -1,13 +1,15 @@
 # 🕒 Digital Clock in Python
 
-A simple Digital Clock application built using *Python* and *Tkinter. The clock displays the current time in **12-hour format (HH:MM:SS AM/PM)* and updates every second.
+## 📌 InternPE Internship Project
+
+This project was developed as part of the *InternPE Python Programming Internship. It is a simple Digital Clock application built using **Python* and *Tkinter* that displays the current time in *12-hour format (HH:MM:SS AM/PM)* and updates every second.
 
 ## 🚀 Features
 
 - Displays current time in 12-hour format
 - Shows AM/PM
-- Updates automatically every second
-- Simple and user-friendly GUI
+- Updates every second automatically
+- Simple and attractive GUI
 - Built using Python Tkinter
 
 ## 🛠️ Technologies Used
@@ -26,23 +28,29 @@ digital-clock-in-python/
 
 ## ▶️ How to Run
 
-1. Install Python 3.
-2. Save the code as clock.py.
-3. Open the terminal in the project folder.
+1. Install Python 3 on your system.
+2. Clone this repository or download the project.
+3. Open the project folder in VS Code or any Python IDE.
 4. Run the following command:
 
 bash
 python clock.py
 
 
-## 💻 Sample Output
+## 💻 Output
+
+The application displays the current time in *12-hour format (HH:MM:SS AM/PM)* and updates every second.
+
+Example:
 
 
 09:45:30 PM
 
 
-A GUI window will open displaying the current time.
+## 🎯 Internship
 
-## 📌 Author
+This project was created as *Task 1* for the *InternPE Python Programming Internship*.
+
+## 👨‍💻 Author
 
 *Pratham Rana*
